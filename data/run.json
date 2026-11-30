@@ -1,15 +1,15 @@
 {
- "datum": "2026-11-23",
- "gestartet": "2026-11-23T06:44:26+01:00",
- "dauerSekunden": 194,
- "offen": 675,
- "neuHeute": 66,
- "geschlossenHeute": 69,
- "geschlossenInDatei": 204,
+ "datum": "2026-11-30",
+ "gestartet": "2026-11-30T06:50:10+01:00",
+ "dauerSekunden": 196,
+ "offen": 696,
+ "neuHeute": 155,
+ "geschlossenHeute": 138,
+ "geschlossenInDatei": 338,
  "offenProQuelle": {
-  "ba": 460,
-  "ashby": 94,
-  "arbeitnow": 70,
+  "ba": 462,
+  "arbeitnow": 96,
+  "ashby": 87,
   "greenhouse": 25,
   "workable": 10,
   "smartrecruiters": 9,
@@ -17,61 +17,61 @@
   "personio": 3
  },
  "offenProRolle": {
-  "fc": 210,
-  "am": 98,
-  "ein": 80,
-  "ae": 74,
-  "tr": 52,
-  "ren": 40,
-  "gtm": 32,
-  "rec": 21,
-  "pm": 20,
-  "bd": 19,
-  "fa": 15,
-  "hr": 8,
-  "ir": 3,
+  "fc": 212,
+  "am": 101,
+  "ein": 77,
+  "ae": 69,
+  "tr": 57,
+  "gtm": 37,
+  "ren": 34,
+  "bd": 25,
+  "rec": 24,
+  "pm": 23,
+  "fa": 23,
+  "hr": 7,
+  "ir": 4,
   "cx": 2,
   "com": 1
  },
- "ausgeschlossen": 15,
- "zusammengefuehrt": 40,
+ "ausgeschlossen": 12,
+ "zusammengefuehrt": 44,
  "quellen": {
   "firmen": {
-   "stellen": 156,
+   "stellen": 148,
    "aufrufe": 55,
    "firmen_mit_fehler": [],
    "aussortiert": {
-    "ort passt nicht": 1772,
-    "titel passt zu keiner rolle": 437,
-    "andere sprache als deutsch/englisch": 191,
-    "praktikum/teilzeit/ausbildung": 109
+    "ort passt nicht": 1790,
+    "titel passt zu keiner rolle": 425,
+    "andere sprache als deutsch/englisch": 178,
+    "praktikum/teilzeit/ausbildung": 107
    }
   },
   "arbeitnow": {
-   "stellen": 81,
-   "aufrufe": 31,
+   "stellen": 103,
+   "aufrufe": 29,
    "aussortiert": {
-    "ort passt nicht": 4519,
-    "praktikum/teilzeit/ausbildung": 630,
-    "titel passt zu keiner rolle": 567,
-    "andere sprache als deutsch/englisch": 210
+    "ort passt nicht": 4260,
+    "titel passt zu keiner rolle": 560,
+    "praktikum/teilzeit/ausbildung": 627,
+    "andere sprache als deutsch/englisch": 136
    }
   },
   "arbeitsagentur": {
-   "stellen": 493,
-   "aufrufe": 259,
+   "stellen": 501,
+   "aufrufe": 294,
    "aussortiert": {
-    "titel passt zu keiner rolle": 1954,
-    "nur teilzeit": 376,
-    "außendienst/callcenter/vermittlung": 161,
-    "nicht in berlin": 349,
-    "praktikum/ausbildung/werkstudent": 112,
-    "andere sprache als deutsch/englisch": 17,
-    "minijob": 11,
-    "trading: lager/fahrer/auto/finanzhandel": 35
+    "titel passt zu keiner rolle": 2008,
+    "außendienst/callcenter/vermittlung": 164,
+    "nur teilzeit": 315,
+    "nicht in berlin": 333,
+    "praktikum/ausbildung/werkstudent": 106,
+    "andere sprache als deutsch/englisch": 18,
+    "minijob": 15,
+    "trading: lager/fahrer/auto/finanzhandel": 29
    },
    "abgeschnitten": [
-    "Einkauf Verkauf: 1648 Treffer, nur 300 gelesen"
+    "Einkauf Verkauf: 1610 Treffer, nur 300 gelesen"
    ]
   }
  },
